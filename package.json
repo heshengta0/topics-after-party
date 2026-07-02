@@ -1,0 +1,15 @@
+{
+  "name": "topics-after-party-lite",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.2.0",
+    "hono": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
